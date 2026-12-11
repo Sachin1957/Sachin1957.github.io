@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sachin B A — Aspiring Data Analyst &amp; AI/Data Science Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Sachin B A — Aspiring Data Analyst, Artificial Intelligence and Data Science graduate skilled in SQL, Python, Excel, Power BI, and exploratory data analysis."
+  />
+  <meta
+    name="keywords"
+    content="Sachin B A, Data Analyst, AI and Data Science, Power BI, SQL, Python, Portfolio, Business Intelligence, Coorg Institute of Technology"
+  />
+  <meta name="author" content="Sachin B A" />
+  <meta name="theme-color" content="#09090b" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Sachin B A — Aspiring Data Analyst | AI &amp; Data Science Graduate" />
+  <meta
+    property="og:description"
+    content="Turning data into meaningful insights through SQL, Python, Power BI, and analytical problem-solving."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2309090b'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%233b82f6' stroke-opacity='0.5' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f4f4f5' font-family='Inter, system-ui, sans-serif' font-weight='700' font-size='26'%3ESB%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Subtle Ambient Background -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-orb bg-orb--blue"></div>
+    <div class="bg-orb bg-orb--violet"></div>
+    <div class="bg-orb bg-orb--cyan"></div>
+  </div>
+
+  <!-- A. Sticky Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Sachin B A — Home">
+        <span class="brand-mark" aria-hidden="true">SB</span>
+        <span class="brand-name">Sachin B A</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+          <li><a href="#resume" class="nav-link" data-section="resume">Resume</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn--sm btn--ghost desktop-cta">Let's Talk</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link is-active" data-section="home">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="mobile-nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="mobile-nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#experience" class="mobile-nav-link" data-section="experience">Experience</a></li>
+          <li><a href="#resume" class="mobile-nav-link" data-section="resume">Resume</a></li>
+          <li><a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- B. Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Hello, I'm Sachin B A</span>
+          </div>
+
+          <h1 class="hero-title">
+            Turning Data Into <span class="text-gradient">Meaningful Insights.</span>
+          </h1>
+
+          <p class="hero-role">
+            Aspiring Data Analyst <span class="divider-pipe" aria-hidden="true">|</span>
+            AI &amp; Data Science Graduate <span class="divider-pipe" aria-hidden="true">|</span>
+            Technology Enthusiast
+          </p>
+
+          <p class="hero-description">
+            I am an Artificial Intelligence and Data Science graduate passionate about transforming raw data
+            into meaningful insights. I have practical knowledge of SQL, Python, Excel, Power BI, data
+            visualization, and analytical problem-solving. I enjoy working on real-world projects and
+            continuously improving my technical skills.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn--primary">
+              <span>View My Projects</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="assets/resume.pdf" download="Sachin_B_A_Resume.pdf" class="btn btn--secondary">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-social">
+            <span class="hero-social__label">Connect</span>
+            <div class="social-links">
+              <a
+                href="https://www.linkedin.com/in/sachin-ba-placeholder"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                aria-label="LinkedIn profile (placeholder link)"
+                title="LinkedIn (Placeholder)"
+              >
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+              </a>
+              <a
+                href="https://github.com/Sachin1957"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                aria-label="GitHub profile"
+                title="GitHub"
+              >
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" data-delay="120">
+          <div class="profile-card glass-card">
+            <div class="profile-glow" aria-hidden="true"></div>
+            <div class="profile-frame">
+              <img
+                src="assets/profile.png"
+                alt="Sachin B A — Stylized dark-mode profile avatar placeholder"
+                class="profile-image"
+                width="420"
+                height="420"
+              />
+            </div>
+            <div class="profile-meta">
+              <div class="profile-meta__row">
+                <span class="mono-label">FOCUS</span>
+                <span class="profile-meta__value">Data Analytics &amp; BI</span>
+              </div>
+              <div class="profile-meta__row">
+                <span class="mono-label">DEGREE</span>
+                <span class="profile-meta__value">B.E. AI &amp; Data Science</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. About Me -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Analytical Thinking Meets Practical Engineering</h2>
+          <p class="section-subtitle">
+            Combining a foundation in Artificial Intelligence &amp; Data Science with clear communication
+            and hands-on business intelligence problem-solving.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card about-main reveal" data-spotlight>
+            <div class="card-badge">Background</div>
+            <h3 class="about-main__title">B.E. in Artificial Intelligence and Data Science</h3>
+            <p class="about-main__text">
+              As an Artificial Intelligence and Data Science graduate, I focus on bridging raw datasets
+              and clear, actionable business understanding. My core interest lies in Data Analytics,
+              Business Intelligence, and emerging technology workflows that solve practical problems.
+            </p>
+            <p class="about-main__text">
+              Whether cleaning complex transaction logs with SQL and Python or designing intuitive Power BI
+              dashboards, I thrive on continuous learning and tackling real-world analytical challenges
+              with clarity and rigor.
+            </p>
+            <div class="about-tags">
+              <span class="pill-tag">Data Analytics</span>
+              <span class="pill-tag">Business Intelligence</span>
+              <span class="pill-tag">Technology</span>
+              <span class="pill-tag">Real-World Problem Solving</span>
+            </div>
+          </article>
+
+          <div class="about-pillars">
+            <article class="glass-card pillar-card reveal" data-delay="60" data-spotlight>
+              <div class="pillar-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 3v18h18"></path>
+                  <path d="m19 9-5 5-4-4-3 3"></path>
+                </svg>
+              </div>
+              <h3 class="pillar-title">Data Analytics &amp; BI</h3>
+              <p class="pillar-text">
+                Passionate about turning structured and unstructured data into intuitive dashboards,
+                metrics, and business insights.
+              </p>
+            </article>
+
+            <article class="glass-card pillar-card reveal" data-delay="120" data-spotlight>
+              <div class="pillar-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+              </div>
+              <h3 class="pillar-title">Problem-Solving Mindset</h3>
+              <p class="pillar-text">
+                Structured analytical thinking to frame questions, explore anomalies, and validate
+                data-driven conclusions.
+              </p>
+            </article>
+
+            <article class="glass-card pillar-card reveal" data-delay="180" data-spotlight>
+              <div class="pillar-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <h3 class="pillar-title">Leadership &amp; Communication</h3>
+              <p class="pillar-text">
+                Collaborating effectively across project teams and presenting technical findings in clear,
+                stakeholder-friendly language.
+              </p>
+            </article>
+
+            <article class="glass-card pillar-card reveal" data-delay="240" data-spotlight>
+              <div class="pillar-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </div>
+              <h3 class="pillar-title">Passion for Learning</h3>
+              <p class="pillar-text">
+                Dedicated to continuous skill development through hands-on experimentation and real-world
+                analytical challenges.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Technical Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Technical Skills</span>
+          <h2 class="section-title">Tools &amp; Technologies</h2>
+          <p class="section-subtitle">
+            Core languages, analytics frameworks, visualization practices, and developer tools I work with.
+          </p>
+        </div>
+
+        <div class="skill-filters reveal" role="tablist" aria-label="Filter technical skills by category">
+          <button type="button" class="filter-chip is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-chip" data-filter="programming" role="tab" aria-selected="false">Programming</button>
+          <button type="button" class="filter-chip" data-filter="analytics" role="tab" aria-selected="false">Data Analytics</button>
+          <button type="button" class="filter-chip" data-filter="visualization" role="tab" aria-selected="false">Visualization</button>
+          <button type="button" class="filter-chip" data-filter="tools" role="tab" aria-selected="false">Tools</button>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming -->
+          <article class="glass-card skill-card reveal" data-category="programming" data-spotlight>
+            <div class="skill-card__header">
+              <div class="skill-icon skill-icon--blue" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <span class="mono-label">01 / CORE</span>
+                <h3 class="skill-card__title">Programming</h3>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-dot"></span>
+                <span>Python</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-dot"></span>
+                <span>SQL</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Data Analytics -->
+          <article class="glass-card skill-card reveal" data-category="analytics" data-delay="60" data-spotlight>
+            <div class="skill-card__header">
+              <div class="skill-icon skill-icon--cyan" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="mono-label">02 / ANALYSIS</span>
+                <h3 class="skill-card__title">Data Analytics</h3>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-dot"></span>
+                <span>Microsoft Excel</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-dot"></span>
+                <span>Power BI</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-dot"></span>
+                <span>Pandas</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-dot"></span>
+                <span>NumPy</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Visualization -->
+          <article class="glass-card skill-card reveal" data-category="visualization" data-delay="120" data-spotlight>
+            <div class="skill-card__header">
+              <div class="skill-icon skill-icon--violet" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10"></line>
+                  <line x1="12" y1="20" x2="12" y2="4"></line>
+                  <line x1="6" y1="20" x2="6" y2="14"></line>
+                </svg>
+              </div>
+              <div>
+                <span class="mono-label">03 / INSIGHTS</span>
+                <h3 class="skill-card__title">Visualization</h3>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-dot"></span>
+                <span>Power BI Dashboards</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-dot"></span>
+                <span>Data Visualization</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-dot"></span>
+                <span>Data Cleaning</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-dot"></span>
+                <span>Exploratory Data Analysis</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Tools -->
+          <article class="glass-card skill-card reveal" data-category="tools" data-delay="180" data-spotlight>
+            <div class="skill-card__header">
+              <div class="skill-icon skill-icon--blue" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="mono-label">04 / WORKFLOW</span>
+                <h3 class="skill-card__title">Tools</h3>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-dot"></span>
+                <span>MySQL</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-dot"></span>
+                <span>Jupyter Notebook</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-dot"></span>
+                <span>Google Colab</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-dot"></span>
+                <span>VS Code</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-dot"></span>
+                <span>GitHub</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. Featured Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Featured Projects</span>
+          <h2 class="section-title">Selected Analytics &amp; AI Projects</h2>
+          <p class="section-subtitle">
+            Hands-on projects applying data cleaning, dashboard design, OCR computer vision, and geospatial clustering.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="glass-card project-card reveal" data-spotlight>
+            <div class="project-media">
+              <img
+                src="assets/project-images/ecommerce-sales.png"
+                alt="E-Commerce Sales Analysis dashboard preview"
+                class="project-image"
+                loading="lazy"
+                width="640"
+                height="360"
+              />
+              <span class="project-metric">1,000+ Transactions</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">E-Commerce Sales Analysis</h3>
+              <p class="project-description">
+                Analyzed more than 1,000 transactions to uncover revenue patterns and customer purchasing
+                trends through structured data cleaning, EDA, and an interactive Power BI dashboard.
+              </p>
+              <ul class="project-highlights">
+                <li>Analyzed more than 1,000 e-commerce transactions</li>
+                <li>Performed data cleaning and exploratory data analysis</li>
+                <li>Created an interactive Power BI dashboard for business insights</li>
+              </ul>
+              <div class="project-tech" aria-label="Technologies used">
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">Excel</span>
+                <span class="tech-tag">Power BI</span>
+                <span class="tech-tag">Python</span>
+              </div>
+              <div class="project-footer">
+                <a
+                  href="https://github.com/sachin-ba-placeholder/ecommerce-sales-analysis"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--sm btn--secondary project-btn"
+                  aria-label="View E-Commerce Sales Analysis on GitHub (placeholder link)"
+                >
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                  </svg>
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="glass-card project-card reveal" data-delay="90" data-spotlight>
+            <div class="project-media">
+              <img
+                src="assets/project-images/document-fraud.png"
+                alt="Document Fraud Detection System OCR verification preview"
+                class="project-image"
+                loading="lazy"
+                width="640"
+                height="360"
+              />
+              <span class="project-metric">88% Accuracy</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Document Fraud Detection System</h3>
+              <p class="project-description">
+                Developed an automated document fraud detection system combining OCR, image-processing,
+                and machine learning techniques—achieving 88% accuracy during project evaluation.
+              </p>
+              <ul class="project-highlights">
+                <li>OCR and image-processing verification pipeline</li>
+                <li>Implemented machine learning approaches for tamper detection</li>
+                <li>Achieved 88% accuracy in project evaluation</li>
+              </ul>
+              <div class="project-tech" aria-label="Technologies used">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">OpenCV</span>
+                <span class="tech-tag">Tesseract OCR</span>
+                <span class="tech-tag">Machine Learning</span>
+                <span class="tech-tag">Streamlit</span>
+              </div>
+              <div class="project-footer">
+                <a
+                  href="https://github.com/sachin-ba-placeholder/document-fraud-detection"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--sm btn--secondary project-btn"
+                  aria-label="View Document Fraud Detection System on GitHub (placeholder link)"
+                >
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                  </svg>
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="glass-card project-card reveal" data-delay="180" data-spotlight>
+            <div class="project-media">
+              <img
+                src="assets/project-images/hotspot-map.png"
+                alt="Child Labour Hotspot Identification geospatial clustering preview"
+                class="project-image"
+                loading="lazy"
+                width="640"
+                height="360"
+              />
+              <span class="project-metric">Geospatial Clustering</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Child Labour Hotspot Identification</h3>
+              <p class="project-description">
+                Built a data-driven workflow using unsupervised clustering and anomaly detection to identify
+                high-risk regions and visualize geographical risk patterns interactively.
+              </p>
+              <ul class="project-highlights">
+                <li>Data-driven identification of high-risk regions</li>
+                <li>Applied clustering and anomaly detection techniques</li>
+                <li>Visualized geographical risk patterns using Folium</li>
+              </ul>
+              <div class="project-tech" aria-label="Technologies used">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Pandas</span>
+                <span class="tech-tag">Scikit-learn</span>
+                <span class="tech-tag">K-Means</span>
+                <span class="tech-tag">Folium</span>
+              </div>
+              <div class="project-footer">
+                <a
+                  href="https://github.com/sachin-ba-placeholder/child-labour-hotspot-identification"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--sm btn--secondary project-btn"
+                  aria-label="View Child Labour Hotspot Identification on GitHub (placeholder link)"
+                >
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                  </svg>
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. Experience / Career Journey & G. Education -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Career Journey &amp; Education</span>
+          <h2 class="section-title">Academic Foundation &amp; Hands-On Readiness</h2>
+          <p class="section-subtitle">
+            Building strong analytical capability through project execution, structured learning, and engineering education.
+          </p>
+        </div>
+
+        <div class="journey-layout">
+          <!-- Experience / Career Journey Timeline -->
+          <div class="timeline reveal">
+            <article class="timeline-item glass-card" data-spotlight>
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <span class="mono-label">STAGE 01</span>
+              <h3 class="timeline-title">Recent Graduate</h3>
+              <p class="timeline-text">
+                Recent Artificial Intelligence and Data Science graduate ready to contribute to Data Analyst,
+                Business Intelligence, and entry-level technology roles with strong analytical fundamentals.
+              </p>
+            </article>
+
+            <article class="timeline-item glass-card" data-delay="60" data-spotlight>
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <span class="mono-label">STAGE 02</span>
+              <h3 class="timeline-title">Academic Project Experience</h3>
+              <p class="timeline-text">
+                Delivered end-to-end academic projects covering document fraud detection with OCR and machine
+                learning as well as geospatial hotspot identification using clustering algorithms.
+              </p>
+            </article>
+
+            <article class="timeline-item glass-card" data-delay="120" data-spotlight>
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <span class="mono-label">STAGE 03</span>
+              <h3 class="timeline-title">Hands-on Data Analytics Projects</h3>
+              <p class="timeline-text">
+                Practiced real-world data workflows: querying relational data with SQL, cleaning datasets
+                with Python and Excel, performing exploratory analysis, and building Power BI dashboards.
+              </p>
+            </article>
+
+            <article class="timeline-item glass-card" data-delay="180" data-spotlight>
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <span class="mono-label">STAGE 04</span>
+              <h3 class="timeline-title">Continuous Technical Learning</h3>
+              <p class="timeline-text">
+                Committed to ongoing learning across modern BI workflows, SQL optimization, Python data
+                libraries, and practical problem-solving.
+              </p>
+            </article>
+          </div>
+
+          <!-- G. Education Card -->
+          <aside id="education" class="education-column reveal" data-delay="100" aria-label="Education">
+            <div class="glass-card education-card" data-spotlight>
+              <div class="education-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <span class="mono-label">EDUCATION</span>
+              <h3 class="education-degree">
+                Bachelor of Engineering – Artificial Intelligence and Data Science
+              </h3>
+              <p class="education-school">Coorg Institute of Technology</p>
+              <div class="education-divider"></div>
+              <p class="education-summary">
+                Focused on artificial intelligence, data science methodologies, data structures, relational
+                databases, and applied analytical problem-solving through project-based coursework.
+              </p>
+              <div class="education-tags">
+                <span class="pill-tag">Artificial Intelligence</span>
+                <span class="pill-tag">Data Science</span>
+                <span class="pill-tag">Data Analytics</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. Resume Section -->
+    <section id="resume" class="section">
+      <div class="container">
+        <div class="glass-card resume-banner reveal" data-spotlight>
+          <div class="resume-content">
+            <span class="section-eyebrow">Resume</span>
+            <h2 class="resume-title">Explore My Qualifications &amp; Project Summary</h2>
+            <p class="resume-text">
+              AI &amp; Data Science graduate equipped with practical skills in SQL, Python, Microsoft Excel,
+              Power BI, data cleaning, and exploratory data analysis—ready to add value to data and
+              technology teams.
+            </p>
+          </div>
+          <div class="resume-actions">
+            <a href="assets/resume.pdf" download="Sachin_B_A_Resume.pdf" class="btn btn--primary">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+            <a
+              href="assets/resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--secondary"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+              <span>Open Resume</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- I. Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contact</span>
+          <h2 class="section-title">Let's Connect and Build Something Great.</h2>
+          <p class="section-subtitle">
+            Open to Data Analyst, Business Intelligence, Junior IT, and entry-level technology opportunities.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Details -->
+          <div class="contact-info reveal">
+            <div class="glass-card contact-card" data-spotlight>
+              <span class="mono-label">DIRECT CHANNELS</span>
+              <h3 class="contact-card__title">Reach Out Directly</h3>
+              <p class="contact-card__desc">
+                Feel free to connect regarding roles, collaborations, or analytical projects.
+              </p>
+
+              <div class="contact-links">
+                <div class="contact-link-row">
+                  <a href="mailto:sachisachin1957@gmail.com" class="contact-link">
+                    <span class="contact-link__icon" aria-hidden="true">
+                      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                      </svg>
+                    </span>
+                    <span class="contact-link__meta">
+                      <span class="contact-link__label">Email</span>
+                      <span class="contact-link__value" id="contact-email">sachisachin1957@gmail.com</span>
+                    </span>
+                  </a>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    id="copy-email-btn"
+                    aria-label="Copy email address to clipboard"
+                    title="Copy email"
+                  >
+                    Copy
+                  </button>
+                </div>
+
+                <a
+                  href="https://www.linkedin.com/in/sachin-ba-placeholder"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-link"
+                >
+                  <span class="contact-link__icon" aria-hidden="true">
+                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                    </svg>
+                  </span>
+                  <span class="contact-link__meta">
+                    <span class="contact-link__label">LinkedIn (Placeholder)</span>
+                    <span class="contact-link__value">linkedin.com/in/sachin-ba-placeholder</span>
+                  </span>
+                </a>
+
+                <a
+                  href="https://github.com/Sachin1957"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-link"
+                >
+                  <span class="contact-link__icon" aria-hidden="true">
+                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                    </svg>
+                  </span>
+                  <span class="contact-link__meta">
+                    <span class="contact-link__label">GitHub</span>
+                    <span class="contact-link__value">github.com/Sachin1957</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="glass-card contact-form reveal" id="contact-form" data-delay="90" novalidate data-spotlight>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name" class="form-label">Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  class="form-input"
+                  placeholder="Your full name"
+                  autocomplete="name"
+                  required
+                />
+                <span class="form-error" id="name-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-input"
+                  placeholder="you@company.com"
+                  autocomplete="email"
+                  required
+                />
+                <span class="form-error" id="email-error" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject" class="form-label">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                class="form-input"
+                placeholder="Role inquiry or project collaboration"
+                required
+              />
+              <span class="form-error" id="subject-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                class="form-input form-textarea"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+              <span class="form-error" id="message-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--primary btn--full" id="submit-btn">
+                <span class="btn-label">Send Message</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- J. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <span class="footer-name">Sachin B A</span>
+        <p class="footer-role">
+          Aspiring Data Analyst | AI &amp; Data Science Graduate | Technology Enthusiast
+        </p>
+      </div>
+
+      <div class="footer-right">
+        <div class="social-links" aria-label="Footer social links">
+          <a
+            href="https://www.linkedin.com/in/sachin-ba-placeholder"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-icon-btn"
+            aria-label="LinkedIn (placeholder link)"
+          >
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+            </svg>
+          </a>
+          <a
+            href="https://github.com/Sachin1957"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-icon-btn"
+            aria-label="GitHub profile"
+          >
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+            </svg>
+          </a>
+          <a
+            href="mailto:sachisachin1957@gmail.com"
+            class="social-icon-btn"
+            aria-label="Email Sachin B A"
+          >
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+          </a>
+        </div>
+
+        <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+          <span>Back to Top</span>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="copyright">&copy; <span id="current-year">2026</span> Sachin B A. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

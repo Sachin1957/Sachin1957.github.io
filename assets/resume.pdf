@@ -1,0 +1,52 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 1767 >> stream
+BT
+/F1 11 Tf
+50 750 Td
+15 TL
+(Sachin B A) Tj
+T* (Aspiring Data Analyst | AI & Data Science Graduate | Technology Enthusiast) Tj
+T* (Email: sachisachin1957@gmail.com | LinkedIn: linkedin.com/in/sachin-ba-placeholder | GitHub: github.com/sachin-ba-placeholder) Tj
+T* () Tj
+T* (PROFESSIONAL SUMMARY) Tj
+T* (Artificial Intelligence and Data Science graduate passionate about transforming raw data into) Tj
+T* (meaningful insights. Practical knowledge of SQL, Python, Excel, Power BI, data visualization,) Tj
+T* (and analytical problem-solving.) Tj
+T* () Tj
+T* (EDUCATION) Tj
+T* (Bachelor of Engineering - Artificial Intelligence and Data Science) Tj
+T* (Coorg Institute of Technology) Tj
+T* () Tj
+T* (TECHNICAL SKILLS) Tj
+T* (Programming: Python, SQL) Tj
+T* (Data Analytics: Microsoft Excel, Power BI, Pandas, NumPy) Tj
+T* (Visualization: Power BI Dashboards, Data Visualization, Data Cleaning, Exploratory Data Analysis) Tj
+T* (Tools: MySQL, Jupyter Notebook, Google Colab, VS Code, GitHub) Tj
+T* () Tj
+T* (ACADEMIC & HANDS-ON PROJECTS) Tj
+T* (1. E-Commerce Sales Analysis \\(SQL, Excel, Power BI, Python\\)) Tj
+T* (   - Analyzed more than 1,000 transactions; performed data cleaning, EDA, and built an interactive Power BI dashboard.) Tj
+T* (2. Document Fraud Detection System \\(Python, OpenCV, Tesseract OCR, Machine Learning, Streamlit\\)) Tj
+T* (   - Developed an OCR and image-processing fraud detection pipeline achieving 88% evaluation accuracy.) Tj
+T* (3. Child Labour Hotspot Identification \\(Python, Pandas, Scikit-learn, K-Means, Folium\\)) Tj
+T* (   - Applied clustering and anomaly detection to identify high-risk regions and visualize geographical risk patterns.) Tj
+T* () Tj
+T* ([Placeholder Resume PDF - Replace with your latest official resume]) Tj
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002060 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+2130
+%%EOF
